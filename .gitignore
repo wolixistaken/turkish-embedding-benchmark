@@ -1,0 +1,17 @@
+# Büyük embedding tensörleri (kod ilk çalıştırmada yeniden üretir)
+*.pt
+
+# Veri setleri — öğrenci verisi gizlilik nedeniyle paylaşılmaz
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

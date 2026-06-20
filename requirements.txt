@@ -1,0 +1,9 @@
+pandas
+numpy
+torch
+scikit-learn
+sentence-transformers
+seaborn
+matplotlib
+tqdm
+openpyxl
